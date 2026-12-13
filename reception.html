@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reception — BODELAMA</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="reception.css">
+</head>
+<body>
+    <header>
+        <h1 id="h0"><b>BODEMALA</b></h1>
+        <section id="s1">
+            <div id="d1"><a href="#">Accueil</a></div>
+            <div id="d1"><a href="#">Chambre</a></div>
+            <div id="d1"><a href="#">Restaurant</a></div>
+            <div id="d1"><a href="#s3">Contact</a></div>
+        </section>
+    </header>
+
+    <section id="s2">
+        <div id="d6">
+            <p id="p1"><b>Service de réception</b></p>
+            <h1 id="h1">Une équipe à votre écoute, jour et nuit.</h1>
+            <p id="p2">De l'arrivée au départ, notre réception s'occupe de tout : enregistrement, transferts, recommandations et demandes spéciales.</p>
+        </div>
+        <h1 class="machine">Soyez la bienvenue chez BODEMALA, visitez notre site pour vos renseignements et demandes !!!</h1>
+    </section>
+
+    <div id="d0">
+        <button id="b1" onclick="document.querySelector('#F').scrollIntoView({behavior:'smooth'})">Faire une demande</button>
+        <button id="b2" onclick="document.querySelector('#c6').scrollIntoView({behavior:'smooth'})">Nous contacter</button>
+    </div>
+
+    <section id="s3">
+        <div id="d2">
+            <p id="c1">Ouverte 24h/24, 7j/7</p>
+            <div id="c0">
+                <span><i class="bi bi-telephone"></i> Téléphone : 06 00 00 00 00</span>
+                <span><i class="bi bi-whatsapp"></i> WhatsApp : 06 00 00 00 00</span>
+                <span><i class="bi bi-envelope"></i> E-mail : contact@bodemala.com</span>
+                <p id="c3">Pour une demande urgente, appelez directement la réception.</p>
+            </div>
+        </div>
+        <div id="z5">
+            <img id="img2" src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&amp;fit=crop&amp;w=1170&amp;q=80" alt="Une chambre d'hôtel">
+        </div>
+    </section>
+
+    <section class="infos">
+        <div class="infos-contenu">
+            <div class="info"><span class="info-titre">Arrivée</span><span class="info-valeur">Dès 15:00</span></div>
+            <div class="info"><span class="info-titre">Départ</span><span class="info-valeur">Avant 12:00</span></div>
+            <div class="info"><span class="info-titre">Réception</span><span class="info-valeur">24h/24, 7j/7</span></div>
+            <div class="info"><span class="info-titre">Langues</span><span class="info-valeur">Français · Arabe · Anglais</span></div>
+        </div>
+    </section>
+
+    <section id="c5">
+        <p id="p4">NOS SERVICES</p>
+        <h1 id="h2"><b>Ce que nous faisons pour vous</b></h1>
+        <div id="g1"><i class="bi bi-key"></i> Enregistrement et départ — une arrivée fluide et un départ tardif possible sur demande.</div>
+        <div id="g2"><i class="bi bi-bell"></i> Conciergerie — restaurants, excursions et billets réservés pour vous.</div>
+        <div id="g3"><i class="bi bi-car-front"></i> Transferts — taxi ou chauffeur depuis l'aéroport ou la gare.</div>
+        <div id="g4"><i class="bi bi-suitcase-lg"></i> Bagagerie — vos bagages gardés en sécurité.</div>
+        <div id="g5"><i class="bi bi-alarm"></i> Réveil et demandes — oreillers, serviettes, repassage : une demande suffit.</div>
+        <div id="g6"><i class="bi bi-compass"></i> Informations locales — plans, horaires et bonnes adresses.</div>
+    </section>
+
+    <section id="c6">
+        <div id="a1">
+            <p id="p5">Demande en ligne</p>
+            <h1 id="h3">Une demande ? Écrivez-nous.</h1>
+            <p id="p6">Précisez votre numéro de chambre et votre besoin, la réception s'en charge.</p>
+            <img src="https://images.stockcake.com/public/d/f/3/df3b627c-d3e3-45d6-a9a6-3f6a834f7d3c_large/luxury-hotel-welcome-stockcake.jpg" alt="Accueil de l'hôtel" id="img1">
+        </div>
+        <form id="F" onsubmit="event.preventDefault(); alert('Votre demande a été envoyée à la réception.');">
+            <fieldset><legend>Vos demandes</legend></fieldset>
+            <div id="ligne">
+                <div id="champ"><label for="nom">Nom :</label><input id="nom" type="text" placeholder="Votre nom" required></div>
+                <div id="champ"><label for="chambre">Numéro de chambre :</label><input id="chambre" type="text" placeholder="Ex. 203"></div>
+                <div id="champ">
+                    <label for="demande">Type de demande :</label>
+                    <select id="demande">
+                        <option value="reveil">Réveil</option><option value="serviettes">Serviettes</option>
+                        <option value="repassage">Repassage</option><option value="transport">Transport</option>
+                        <option value="oreillers">Oreillers</option><option value="autre">Autre</option>
+                    </select>
+                </div>
+                <div id="champ"><label for="message">Message :</label><textarea id="message" rows="4" placeholder="Dites-nous ce dont vous avez besoin"></textarea></div>
+                <div id="champ"><button type="submit" id="envoyer">Envoyer à la réception</button></div>
+            </div>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-contenu">
+            <div class="footer-col footer-marque">
+                <div class="footer-logo">BODEMALA</div>
+                <p>Une équipe à votre écoute, jour et nuit.</p>
+                <div class="footer-reseaux">
+                    <a href="https://www.facebook.com/" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="https://web.whatsapp.com/" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col"><h4>L'hôtel</h4><a href="#">Chambres</a><a href="#">Restaurant</a><a href="#">Spa</a><a href="#">Réception</a></div>
+            <div class="footer-col"><h4>Contact</h4><span><i class="bi bi-geo-alt"></i> Casablanca</span><span><i class="bi bi-telephone"></i> 06 06 06 06</span><span><i class="bi bi-envelope"></i> CONTACT@BODEMALA.MA</span><span><i class="bi bi-clock"></i> Réception 24h/24</span></div>
+        </div>
+        <div class="footer-bas"><span>© 2026 BODEMALA. Tous droits réservés.</span><div class="footer-legal"><a href="#">Mentions légales</a><a href="#">Confidentialité</a></div></div>
+    </footer>
+</body>
+</html>
